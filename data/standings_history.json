@@ -52104,6 +52104,18 @@
         "division_rank": 2,
         "conference_rank": 2
       },
+      "Zak S.": {
+        "points": 38,
+        "wins": 16,
+        "losses": 7,
+        "ot_losses": 6,
+        "games_played": 29,
+        "goals_for": 100,
+        "goals_against": 88,
+        "goal_diff": 12,
+        "division_rank": 2,
+        "conference_rank": 3
+      },
       "Jeff C.": {
         "points": 37,
         "wins": 17,
@@ -52113,18 +52125,6 @@
         "goals_for": 112,
         "goals_against": 77,
         "goal_diff": 35,
-        "division_rank": 2,
-        "conference_rank": 3
-      },
-      "Zak S.": {
-        "points": 37,
-        "wins": 16,
-        "losses": 7,
-        "ot_losses": 5,
-        "games_played": 28,
-        "goals_for": 97,
-        "goals_against": 84,
-        "goal_diff": 13,
         "division_rank": 2,
         "conference_rank": 4
       },
@@ -52225,14 +52225,14 @@
         "conference_rank": 14
       },
       "Sean R.": {
-        "points": 22,
-        "wins": 10,
+        "points": 24,
+        "wins": 11,
         "losses": 12,
         "ot_losses": 2,
-        "games_played": 24,
-        "goals_for": 70,
-        "goals_against": 78,
-        "goal_diff": -8,
+        "games_played": 25,
+        "goals_for": 74,
+        "goals_against": 81,
+        "goal_diff": -7,
         "division_rank": 7,
         "conference_rank": 15
       }
