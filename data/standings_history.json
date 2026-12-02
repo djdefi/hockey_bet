@@ -52176,6 +52176,18 @@
         "division_rank": 3,
         "conference_rank": 10
       },
+      "Mike M.": {
+        "points": 26,
+        "wins": 13,
+        "losses": 12,
+        "ot_losses": 0,
+        "games_played": 25,
+        "goals_for": 88,
+        "goals_against": 90,
+        "goal_diff": -2,
+        "division_rank": 5,
+        "conference_rank": 10
+      },
       "Ryan B.": {
         "points": 26,
         "wins": 11,
@@ -52186,7 +52198,7 @@
         "goals_against": 90,
         "goal_diff": -9,
         "division_rank": 6,
-        "conference_rank": 10
+        "conference_rank": 11
       },
       "Brian D.": {
         "points": 26,
@@ -52197,8 +52209,8 @@
         "goals_for": 78,
         "goals_against": 108,
         "goal_diff": -30,
-        "division_rank": 4,
-        "conference_rank": 12
+        "division_rank": 5,
+        "conference_rank": 13
       },
       "Keith R.": {
         "points": 25,
@@ -52209,20 +52221,8 @@
         "goals_for": 103,
         "goals_against": 105,
         "goal_diff": -2,
-        "division_rank": 5,
-        "conference_rank": 13
-      },
-      "Mike M.": {
-        "points": 24,
-        "wins": 12,
-        "losses": 12,
-        "ot_losses": 0,
-        "games_played": 24,
-        "goals_for": 85,
-        "goals_against": 90,
-        "goal_diff": -5,
         "division_rank": 6,
-        "conference_rank": 13
+        "conference_rank": 14
       },
       "Sean R.": {
         "points": 22,
