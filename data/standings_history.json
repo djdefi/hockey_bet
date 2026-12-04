@@ -52379,16 +52379,28 @@
         "conference_rank": 1
       },
       "Travis R.": {
-        "points": 40,
-        "wins": 20,
+        "points": 42,
+        "wins": 21,
         "losses": 8,
         "ot_losses": 0,
-        "games_played": 28,
-        "goals_for": 106,
-        "goals_against": 83,
-        "goal_diff": 23,
+        "games_played": 29,
+        "goals_for": 111,
+        "goals_against": 84,
+        "goal_diff": 27,
         "division_rank": 2,
         "conference_rank": 2
+      },
+      "Jeff C.": {
+        "points": 39,
+        "wins": 18,
+        "losses": 7,
+        "ot_losses": 3,
+        "games_played": 28,
+        "goals_for": 116,
+        "goals_against": 77,
+        "goal_diff": 39,
+        "division_rank": 2,
+        "conference_rank": 3
       },
       "Zak S.": {
         "points": 38,
@@ -52399,18 +52411,6 @@
         "goals_for": 100,
         "goals_against": 88,
         "goal_diff": 12,
-        "division_rank": 2,
-        "conference_rank": 3
-      },
-      "Jeff C.": {
-        "points": 37,
-        "wins": 17,
-        "losses": 7,
-        "ot_losses": 3,
-        "games_played": 27,
-        "goals_for": 112,
-        "goals_against": 77,
-        "goal_diff": 35,
         "division_rank": 2,
         "conference_rank": 4
       },
@@ -52501,12 +52501,12 @@
       "Brian D.": {
         "points": 26,
         "wins": 12,
-        "losses": 16,
+        "losses": 17,
         "ot_losses": 2,
-        "games_played": 30,
-        "goals_for": 80,
-        "goals_against": 113,
-        "goal_diff": -33,
+        "games_played": 31,
+        "goals_for": 83,
+        "goals_against": 123,
+        "goal_diff": -40,
         "division_rank": 6,
         "conference_rank": 14
       },
