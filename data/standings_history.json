@@ -52617,6 +52617,18 @@
         "division_rank": 3,
         "conference_rank": 10
       },
+      "Brian D.": {
+        "points": 28,
+        "wins": 13,
+        "losses": 17,
+        "ot_losses": 2,
+        "games_played": 32,
+        "goals_for": 86,
+        "goals_against": 125,
+        "goal_diff": -39,
+        "division_rank": 4,
+        "conference_rank": 11
+      },
       "Mike M.": {
         "points": 26,
         "wins": 13,
@@ -52638,20 +52650,8 @@
         "goals_for": 107,
         "goals_against": 110,
         "goal_diff": -3,
-        "division_rank": 4,
-        "conference_rank": 11
-      },
-      "Brian D.": {
-        "points": 26,
-        "wins": 12,
-        "losses": 17,
-        "ot_losses": 2,
-        "games_played": 31,
-        "goals_for": 83,
-        "goals_against": 123,
-        "goal_diff": -40,
-        "division_rank": 6,
-        "conference_rank": 14
+        "division_rank": 5,
+        "conference_rank": 12
       },
       "Sean R.": {
         "points": 24,
