@@ -1,24 +1,5 @@
 [
   {
-    "date": "2025-12-05",
-    "season": "2025-2026",
-    "standings": {
-      "Jeff C.": 44,
-      "Mike M.": 36,
-      "Ryan T.": 35,
-      "Keith R.": 33,
-      "Travis R.": 33,
-      "Zak S.": 32,
-      "Sean R.": 31,
-      "Tyler F.": 29,
-      "Brian D.": 29,
-      "Trevor R.": 28,
-      "Dan R.": 27,
-      "Ryan B.": 26,
-      "David K.": 24
-    }
-  },
-  {
     "date": "2025-12-06",
     "season": "2025-2026",
     "standings": {
@@ -52652,6 +52633,168 @@
         "goal_diff": -4,
         "division_rank": 5,
         "conference_rank": 11
+      },
+      "Sean R.": {
+        "points": 24,
+        "wins": 11,
+        "losses": 13,
+        "ot_losses": 2,
+        "games_played": 26,
+        "goals_for": 77,
+        "goals_against": 86,
+        "goal_diff": -9,
+        "division_rank": 7,
+        "conference_rank": 15
+      }
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "season": "2026-2027",
+    "standings": {
+      "Ryan T.": {
+        "points": 46,
+        "wins": 20,
+        "losses": 5,
+        "ot_losses": 6,
+        "games_played": 31,
+        "goals_for": 113,
+        "goals_against": 76,
+        "goal_diff": 37,
+        "division_rank": 1,
+        "conference_rank": 1
+      },
+      "Travis R.": {
+        "points": 44,
+        "wins": 22,
+        "losses": 8,
+        "ot_losses": 0,
+        "games_played": 30,
+        "goals_for": 118,
+        "goals_against": 88,
+        "goal_diff": 30,
+        "division_rank": 2,
+        "conference_rank": 2
+      },
+      "Zak S.": {
+        "points": 40,
+        "wins": 17,
+        "losses": 7,
+        "ot_losses": 6,
+        "games_played": 30,
+        "goals_for": 106,
+        "goals_against": 89,
+        "goal_diff": 17,
+        "division_rank": 2,
+        "conference_rank": 3
+      },
+      "Jeff C.": {
+        "points": 39,
+        "wins": 18,
+        "losses": 7,
+        "ot_losses": 3,
+        "games_played": 28,
+        "goals_for": 116,
+        "goals_against": 77,
+        "goal_diff": 39,
+        "division_rank": 2,
+        "conference_rank": 4
+      },
+      "David K.": {
+        "points": 36,
+        "wins": 15,
+        "losses": 8,
+        "ot_losses": 6,
+        "games_played": 29,
+        "goals_for": 91,
+        "goals_against": 83,
+        "goal_diff": 8,
+        "division_rank": 4,
+        "conference_rank": 6
+      },
+      "Tyler F.": {
+        "points": 35,
+        "wins": 16,
+        "losses": 12,
+        "ot_losses": 3,
+        "games_played": 31,
+        "goals_for": 104,
+        "goals_against": 111,
+        "goal_diff": -7,
+        "division_rank": 5,
+        "conference_rank": 7
+      },
+      "Dan R.": {
+        "points": 33,
+        "wins": 14,
+        "losses": 11,
+        "ot_losses": 5,
+        "games_played": 30,
+        "goals_for": 94,
+        "goals_against": 98,
+        "goal_diff": -4,
+        "division_rank": 7,
+        "conference_rank": 9
+      },
+      "Ryan B.": {
+        "points": 31,
+        "wins": 13,
+        "losses": 11,
+        "ot_losses": 5,
+        "games_played": 29,
+        "goals_for": 93,
+        "goals_against": 97,
+        "goal_diff": -4,
+        "division_rank": 6,
+        "conference_rank": 10
+      },
+      "Mike M.": {
+        "points": 28,
+        "wins": 14,
+        "losses": 13,
+        "ot_losses": 0,
+        "games_played": 27,
+        "goals_for": 100,
+        "goals_against": 97,
+        "goal_diff": 3,
+        "division_rank": 5,
+        "conference_rank": 11
+      },
+      "Trevor R.": {
+        "points": 28,
+        "wins": 13,
+        "losses": 12,
+        "ot_losses": 2,
+        "games_played": 27,
+        "goals_for": 87,
+        "goals_against": 95,
+        "goal_diff": -8,
+        "division_rank": 3,
+        "conference_rank": 10
+      },
+      "Keith R.": {
+        "points": 28,
+        "wins": 13,
+        "losses": 15,
+        "ot_losses": 2,
+        "games_played": 30,
+        "goals_for": 114,
+        "goals_against": 114,
+        "goal_diff": 0,
+        "division_rank": 4,
+        "conference_rank": 11
+      },
+      "Brian D.": {
+        "points": 28,
+        "wins": 13,
+        "losses": 17,
+        "ot_losses": 2,
+        "games_played": 32,
+        "goals_for": 86,
+        "goals_against": 125,
+        "goal_diff": -39,
+        "division_rank": 5,
+        "conference_rank": 12
       },
       "Sean R.": {
         "points": 24,
