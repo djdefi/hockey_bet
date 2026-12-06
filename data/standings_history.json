@@ -52653,14 +52653,14 @@
     "season": "2026-2027",
     "standings": {
       "Ryan T.": {
-        "points": 46,
-        "wins": 20,
+        "points": 48,
+        "wins": 21,
         "losses": 5,
         "ot_losses": 6,
-        "games_played": 31,
-        "goals_for": 113,
-        "goals_against": 76,
-        "goal_diff": 37,
+        "games_played": 32,
+        "goals_for": 115,
+        "goals_against": 77,
+        "goal_diff": 38,
         "division_rank": 1,
         "conference_rank": 1
       },
@@ -52715,12 +52715,12 @@
       "Tyler F.": {
         "points": 35,
         "wins": 16,
-        "losses": 12,
+        "losses": 13,
         "ot_losses": 3,
-        "games_played": 31,
-        "goals_for": 104,
-        "goals_against": 111,
-        "goal_diff": -7,
+        "games_played": 32,
+        "goals_for": 105,
+        "goals_against": 115,
+        "goal_diff": -10,
         "division_rank": 5,
         "conference_rank": 7
       },
@@ -52797,16 +52797,16 @@
         "conference_rank": 12
       },
       "Sean R.": {
-        "points": 24,
-        "wins": 11,
+        "points": 26,
+        "wins": 12,
         "losses": 13,
         "ot_losses": 2,
-        "games_played": 26,
-        "goals_for": 77,
-        "goals_against": 86,
-        "goal_diff": -9,
-        "division_rank": 7,
-        "conference_rank": 15
+        "games_played": 27,
+        "goals_for": 81,
+        "goals_against": 87,
+        "goal_diff": -6,
+        "division_rank": 6,
+        "conference_rank": 13
       }
     }
   }
