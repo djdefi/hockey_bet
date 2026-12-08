@@ -53034,6 +53034,18 @@
         "division_rank": 6,
         "conference_rank": 10
       },
+      "Mike M.": {
+        "points": 30,
+        "wins": 15,
+        "losses": 13,
+        "ot_losses": 0,
+        "games_played": 28,
+        "goals_for": 104,
+        "goals_against": 99,
+        "goal_diff": 5,
+        "division_rank": 5,
+        "conference_rank": 11
+      },
       "Trevor R.": {
         "points": 30,
         "wins": 14,
@@ -53069,18 +53081,6 @@
         "goal_diff": -40,
         "division_rank": 5,
         "conference_rank": 12
-      },
-      "Mike M.": {
-        "points": 28,
-        "wins": 14,
-        "losses": 13,
-        "ot_losses": 0,
-        "games_played": 27,
-        "goals_for": 100,
-        "goals_against": 97,
-        "goal_diff": 3,
-        "division_rank": 5,
-        "conference_rank": 11
       },
       "Sean R.": {
         "points": 26,
