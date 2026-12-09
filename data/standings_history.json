@@ -53084,12 +53084,12 @@
       "Ryan T.": {
         "points": 48,
         "wins": 21,
-        "losses": 5,
+        "losses": 6,
         "ot_losses": 6,
-        "games_played": 32,
-        "goals_for": 115,
-        "goals_against": 77,
-        "goal_diff": 38,
+        "games_played": 33,
+        "goals_for": 116,
+        "goals_against": 82,
+        "goal_diff": 34,
         "division_rank": 1,
         "conference_rank": 1
       },
@@ -53120,26 +53120,26 @@
       "Jeff C.": {
         "points": 43,
         "wins": 20,
-        "losses": 7,
+        "losses": 8,
         "ot_losses": 3,
-        "games_played": 30,
-        "goals_for": 122,
-        "goals_against": 81,
-        "goal_diff": 41,
+        "games_played": 31,
+        "goals_for": 124,
+        "goals_against": 86,
+        "goal_diff": 38,
         "division_rank": 2,
         "conference_rank": 4
       },
       "David K.": {
         "points": 37,
         "wins": 15,
-        "losses": 8,
+        "losses": 9,
         "ot_losses": 7,
-        "games_played": 30,
-        "goals_for": 95,
-        "goals_against": 88,
-        "goal_diff": 7,
-        "division_rank": 4,
-        "conference_rank": 6
+        "games_played": 31,
+        "goals_for": 100,
+        "goals_against": 94,
+        "goal_diff": 6,
+        "division_rank": 5,
+        "conference_rank": 7
       },
       "Tyler F.": {
         "points": 35,
@@ -53165,6 +53165,18 @@
         "division_rank": 7,
         "conference_rank": 9
       },
+      "Trevor R.": {
+        "points": 31,
+        "wins": 14,
+        "losses": 12,
+        "ot_losses": 3,
+        "games_played": 29,
+        "goals_for": 96,
+        "goals_against": 103,
+        "goal_diff": -7,
+        "division_rank": 3,
+        "conference_rank": 10
+      },
       "Ryan B.": {
         "points": 31,
         "wins": 13,
@@ -53176,6 +53188,18 @@
         "goal_diff": -6,
         "division_rank": 6,
         "conference_rank": 10
+      },
+      "Brian D.": {
+        "points": 31,
+        "wins": 14,
+        "losses": 17,
+        "ot_losses": 3,
+        "games_played": 34,
+        "goals_for": 93,
+        "goals_against": 132,
+        "goal_diff": -39,
+        "division_rank": 4,
+        "conference_rank": 11
       },
       "Mike M.": {
         "points": 30,
@@ -53189,18 +53213,6 @@
         "division_rank": 5,
         "conference_rank": 11
       },
-      "Trevor R.": {
-        "points": 30,
-        "wins": 14,
-        "losses": 12,
-        "ot_losses": 2,
-        "games_played": 28,
-        "goals_for": 92,
-        "goals_against": 98,
-        "goal_diff": -6,
-        "division_rank": 3,
-        "conference_rank": 10
-      },
       "Keith R.": {
         "points": 30,
         "wins": 14,
@@ -53210,18 +53222,6 @@
         "goals_for": 119,
         "goals_against": 123,
         "goal_diff": -4,
-        "division_rank": 4,
-        "conference_rank": 11
-      },
-      "Brian D.": {
-        "points": 29,
-        "wins": 13,
-        "losses": 17,
-        "ot_losses": 3,
-        "games_played": 33,
-        "goals_for": 88,
-        "goals_against": 128,
-        "goal_diff": -40,
         "division_rank": 5,
         "conference_rank": 12
       },
@@ -53234,8 +53234,8 @@
         "goals_for": 81,
         "goals_against": 87,
         "goal_diff": -6,
-        "division_rank": 6,
-        "conference_rank": 13
+        "division_rank": 7,
+        "conference_rank": 14
       }
     }
   }
