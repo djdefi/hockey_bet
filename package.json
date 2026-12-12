@@ -28,7 +28,7 @@
     "chart.js": "^4.6.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "serve": "^14.2.8"
   }
 }
