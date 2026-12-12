@@ -53511,14 +53511,14 @@
     "season": "2026-2027",
     "standings": {
       "Travis R.": {
-        "points": 48,
-        "wins": 24,
+        "points": 50,
+        "wins": 25,
         "losses": 8,
         "ot_losses": 0,
-        "games_played": 32,
-        "goals_for": 134,
-        "goals_against": 91,
-        "goal_diff": 43,
+        "games_played": 33,
+        "goals_for": 139,
+        "goals_against": 94,
+        "goal_diff": 45,
         "division_rank": 2,
         "conference_rank": 2
       },
