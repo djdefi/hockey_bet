@@ -24,11 +24,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@primer/css": "^22.3.3",
-    "chart.js": "^4.6.2"
+    "@primer/css": "^22.3.4",
+    "chart.js": "^4.6.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.0",
     "serve": "^14.2.8"
   }
 }
