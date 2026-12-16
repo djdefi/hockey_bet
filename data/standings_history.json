@@ -54085,12 +54085,12 @@
       "Travis R.": {
         "points": 50,
         "wins": 25,
-        "losses": 8,
+        "losses": 9,
         "ot_losses": 0,
-        "games_played": 33,
-        "goals_for": 139,
-        "goals_against": 94,
-        "goal_diff": 45,
+        "games_played": 34,
+        "goals_for": 141,
+        "goals_against": 97,
+        "goal_diff": 44,
         "division_rank": 2,
         "conference_rank": 2
       },
@@ -54154,6 +54154,18 @@
         "division_rank": 5,
         "conference_rank": 7
       },
+      "Ryan B.": {
+        "points": 37,
+        "wins": 16,
+        "losses": 13,
+        "ot_losses": 5,
+        "games_played": 34,
+        "goals_for": 108,
+        "goals_against": 113,
+        "goal_diff": -5,
+        "division_rank": 6,
+        "conference_rank": 9
+      },
       "Dan R.": {
         "points": 37,
         "wins": 16,
@@ -54165,18 +54177,6 @@
         "goal_diff": -4,
         "division_rank": 7,
         "conference_rank": 9
-      },
-      "Ryan B.": {
-        "points": 35,
-        "wins": 15,
-        "losses": 13,
-        "ot_losses": 5,
-        "games_played": 33,
-        "goals_for": 104,
-        "goals_against": 110,
-        "goal_diff": -6,
-        "division_rank": 6,
-        "conference_rank": 10
       },
       "Keith R.": {
         "points": 35,
