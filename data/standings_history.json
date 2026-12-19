@@ -54572,16 +54572,16 @@
         "conference_rank": 5
       },
       "David K.": {
-        "points": 41,
-        "wins": 17,
+        "points": 43,
+        "wins": 18,
         "losses": 10,
         "ot_losses": 7,
-        "games_played": 34,
-        "goals_for": 110,
-        "goals_against": 105,
-        "goal_diff": 5,
-        "division_rank": 5,
-        "conference_rank": 7
+        "games_played": 35,
+        "goals_for": 115,
+        "goals_against": 106,
+        "goal_diff": 9,
+        "division_rank": 4,
+        "conference_rank": 6
       },
       "Dan R.": {
         "points": 39,
@@ -54644,14 +54644,14 @@
         "conference_rank": 11
       },
       "Trevor R.": {
-        "points": 35,
+        "points": 36,
         "wins": 15,
         "losses": 13,
-        "ot_losses": 5,
-        "games_played": 33,
-        "goals_for": 112,
-        "goals_against": 118,
-        "goal_diff": -6,
+        "ot_losses": 6,
+        "games_played": 34,
+        "goals_for": 116,
+        "goals_against": 123,
+        "goal_diff": -7,
         "division_rank": 5,
         "conference_rank": 12
       },
