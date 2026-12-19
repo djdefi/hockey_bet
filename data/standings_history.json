@@ -54511,6 +54511,18 @@
     "date": "2026-12-19",
     "season": "2026-2027",
     "standings": {
+      "Travis R.": {
+        "points": 54,
+        "wins": 27,
+        "losses": 9,
+        "ot_losses": 0,
+        "games_played": 36,
+        "goals_for": 148,
+        "goals_against": 100,
+        "goal_diff": 48,
+        "division_rank": 2,
+        "conference_rank": 2
+      },
       "Ryan T.": {
         "points": 54,
         "wins": 24,
@@ -54522,18 +54534,6 @@
         "goal_diff": 35,
         "division_rank": 1,
         "conference_rank": 1
-      },
-      "Travis R.": {
-        "points": 52,
-        "wins": 26,
-        "losses": 9,
-        "ot_losses": 0,
-        "games_played": 35,
-        "goals_for": 143,
-        "goals_against": 98,
-        "goal_diff": 45,
-        "division_rank": 2,
-        "conference_rank": 2
       },
       "Jeff C.": {
         "points": 47,
