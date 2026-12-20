@@ -54654,6 +54654,18 @@
     "date": "2026-12-20",
     "season": "2026-2027",
     "standings": {
+      "Ryan T.": {
+        "points": 55,
+        "wins": 24,
+        "losses": 7,
+        "ot_losses": 7,
+        "games_played": 38,
+        "goals_for": 132,
+        "goals_against": 98,
+        "goal_diff": 34,
+        "division_rank": 1,
+        "conference_rank": 2
+      },
       "Travis R.": {
         "points": 54,
         "wins": 27,
@@ -54664,18 +54676,6 @@
         "goals_against": 100,
         "goal_diff": 48,
         "division_rank": 2,
-        "conference_rank": 2
-      },
-      "Ryan T.": {
-        "points": 54,
-        "wins": 24,
-        "losses": 7,
-        "ot_losses": 6,
-        "games_played": 37,
-        "goals_for": 129,
-        "goals_against": 94,
-        "goal_diff": 35,
-        "division_rank": 1,
         "conference_rank": 2
       },
       "Jeff C.": {
@@ -54726,6 +54726,18 @@
         "division_rank": 4,
         "conference_rank": 6
       },
+      "Dan R.": {
+        "points": 41,
+        "wins": 18,
+        "losses": 14,
+        "ot_losses": 5,
+        "games_played": 37,
+        "goals_for": 115,
+        "goals_against": 116,
+        "goal_diff": -1,
+        "division_rank": 7,
+        "conference_rank": 9
+      },
       "Ryan B.": {
         "points": 39,
         "wins": 17,
@@ -54737,18 +54749,6 @@
         "goal_diff": -4,
         "division_rank": 6,
         "conference_rank": 8
-      },
-      "Dan R.": {
-        "points": 39,
-        "wins": 17,
-        "losses": 14,
-        "ot_losses": 5,
-        "games_played": 36,
-        "goals_for": 111,
-        "goals_against": 114,
-        "goal_diff": -3,
-        "division_rank": 7,
-        "conference_rank": 9
       },
       "Keith R.": {
         "points": 37,
@@ -54777,12 +54777,12 @@
       "Mike M.": {
         "points": 36,
         "wins": 18,
-        "losses": 14,
+        "losses": 15,
         "ot_losses": 0,
-        "games_played": 32,
-        "goals_for": 116,
-        "goals_against": 107,
-        "goal_diff": 9,
+        "games_played": 33,
+        "goals_for": 118,
+        "goals_against": 112,
+        "goal_diff": 6,
         "division_rank": 5,
         "conference_rank": 11
       },
