@@ -54750,6 +54750,18 @@
         "division_rank": 6,
         "conference_rank": 8
       },
+      "Brian D.": {
+        "points": 39,
+        "wins": 18,
+        "losses": 18,
+        "ot_losses": 3,
+        "games_played": 39,
+        "goals_for": 112,
+        "goals_against": 146,
+        "goal_diff": -34,
+        "division_rank": 3,
+        "conference_rank": 10
+      },
       "Keith R.": {
         "points": 37,
         "wins": 17,
@@ -54759,18 +54771,6 @@
         "goals_for": 135,
         "goals_against": 137,
         "goal_diff": -2,
-        "division_rank": 3,
-        "conference_rank": 10
-      },
-      "Brian D.": {
-        "points": 37,
-        "wins": 17,
-        "losses": 18,
-        "ot_losses": 3,
-        "games_played": 38,
-        "goals_for": 110,
-        "goals_against": 145,
-        "goal_diff": -35,
         "division_rank": 4,
         "conference_rank": 11
       },
@@ -54799,14 +54799,14 @@
         "conference_rank": 12
       },
       "Sean R.": {
-        "points": 30,
+        "points": 31,
         "wins": 14,
         "losses": 16,
-        "ot_losses": 2,
-        "games_played": 32,
-        "goals_for": 94,
-        "goals_against": 103,
-        "goal_diff": -9,
+        "ot_losses": 3,
+        "games_played": 33,
+        "goals_for": 99,
+        "goals_against": 109,
+        "goal_diff": -10,
         "division_rank": 7,
         "conference_rank": 14
       }
