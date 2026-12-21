@@ -54822,14 +54822,14 @@
         "conference_rank": 2
       },
       "Jeff C.": {
-        "points": 47,
-        "wins": 21,
+        "points": 49,
+        "wins": 22,
         "losses": 9,
         "ot_losses": 5,
-        "games_played": 35,
-        "goals_for": 134,
-        "goals_against": 98,
-        "goal_diff": 36,
+        "games_played": 36,
+        "goals_for": 139,
+        "goals_against": 102,
+        "goal_diff": 37,
         "division_rank": 2,
         "conference_rank": 3
       },
@@ -54905,6 +54905,18 @@
         "division_rank": 3,
         "conference_rank": 10
       },
+      "Trevor R.": {
+        "points": 37,
+        "wins": 15,
+        "losses": 13,
+        "ot_losses": 7,
+        "games_played": 35,
+        "goals_for": 120,
+        "goals_against": 128,
+        "goal_diff": -8,
+        "division_rank": 4,
+        "conference_rank": 11
+      },
       "Keith R.": {
         "points": 37,
         "wins": 17,
@@ -54914,8 +54926,8 @@
         "goals_for": 137,
         "goals_against": 140,
         "goal_diff": -3,
-        "division_rank": 4,
-        "conference_rank": 11
+        "division_rank": 5,
+        "conference_rank": 12
       },
       "Mike M.": {
         "points": 36,
@@ -54928,18 +54940,6 @@
         "goal_diff": 6,
         "division_rank": 5,
         "conference_rank": 11
-      },
-      "Trevor R.": {
-        "points": 36,
-        "wins": 15,
-        "losses": 13,
-        "ot_losses": 6,
-        "games_played": 34,
-        "goals_for": 116,
-        "goals_against": 123,
-        "goal_diff": -7,
-        "division_rank": 5,
-        "conference_rank": 12
       },
       "Sean R.": {
         "points": 31,
