@@ -54977,14 +54977,14 @@
         "conference_rank": 3
       },
       "Zak S.": {
-        "points": 47,
-        "wins": 19,
+        "points": 49,
+        "wins": 20,
         "losses": 8,
         "ot_losses": 9,
-        "games_played": 36,
-        "goals_for": 124,
-        "goals_against": 110,
-        "goal_diff": 14,
+        "games_played": 37,
+        "goals_for": 128,
+        "goals_against": 111,
+        "goal_diff": 17,
         "division_rank": 2,
         "conference_rank": 4
       },
@@ -55003,12 +55003,12 @@
       "Tyler F.": {
         "points": 45,
         "wins": 20,
-        "losses": 13,
+        "losses": 14,
         "ot_losses": 5,
-        "games_played": 38,
-        "goals_for": 123,
-        "goals_against": 125,
-        "goal_diff": -2,
+        "games_played": 39,
+        "goals_for": 124,
+        "goals_against": 130,
+        "goal_diff": -6,
         "division_rank": 4,
         "conference_rank": 6
       },
