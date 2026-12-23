@@ -55098,12 +55098,12 @@
       "Travis R.": {
         "points": 54,
         "wins": 27,
-        "losses": 10,
+        "losses": 11,
         "ot_losses": 0,
-        "games_played": 37,
-        "goals_for": 150,
-        "goals_against": 103,
-        "goal_diff": 47,
+        "games_played": 38,
+        "goals_for": 152,
+        "goals_against": 106,
+        "goal_diff": 46,
         "division_rank": 2,
         "conference_rank": 2
       },
@@ -55156,14 +55156,14 @@
         "conference_rank": 6
       },
       "Ryan B.": {
-        "points": 41,
-        "wins": 18,
+        "points": 43,
+        "wins": 19,
         "losses": 13,
         "ot_losses": 5,
-        "games_played": 36,
-        "goals_for": 117,
-        "goals_against": 118,
-        "goal_diff": -1,
+        "games_played": 37,
+        "goals_for": 121,
+        "goals_against": 121,
+        "goal_diff": 0,
         "division_rank": 5,
         "conference_rank": 7
       },
