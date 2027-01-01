@@ -55122,12 +55122,12 @@
       "Jeff C.": {
         "points": 51,
         "wins": 23,
-        "losses": 10,
+        "losses": 11,
         "ot_losses": 5,
-        "games_played": 38,
-        "goals_for": 147,
-        "goals_against": 109,
-        "goal_diff": 38,
+        "games_played": 39,
+        "goals_for": 148,
+        "goals_against": 111,
+        "goal_diff": 37,
         "division_rank": 2,
         "conference_rank": 4
       },
@@ -55144,16 +55144,16 @@
         "conference_rank": 5
       },
       "Tyler F.": {
-        "points": 47,
-        "wins": 21,
+        "points": 49,
+        "wins": 22,
         "losses": 15,
         "ot_losses": 5,
-        "games_played": 41,
-        "goals_for": 129,
-        "goals_against": 136,
-        "goal_diff": -7,
-        "division_rank": 6,
-        "conference_rank": 8
+        "games_played": 42,
+        "goals_for": 131,
+        "goals_against": 137,
+        "goal_diff": -6,
+        "division_rank": 4,
+        "conference_rank": 6
       },
       "Mike M.": {
         "points": 46,
